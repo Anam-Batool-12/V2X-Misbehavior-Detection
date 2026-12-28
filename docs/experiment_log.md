@@ -11,3 +11,11 @@
 | 5 | seed 42, range(5) | Same output as run 1 | results/run5_seed42_5.txt |
 
 **Learned:** A fixed seed makes the results reproducible.
+
+## Step 2: Vehicle movement
+
+- 5 vehicles, 200 seconds, 1000 normal messages.
+- Speed changes by at most 0.5 m/s each second and stays between 10 and 25 m/s.
+- Position uses the average of old and new speed.
+- Check: V1 at t=1 is 17.21 m, which matches (17.12 + 17.30) / 2.
+- Output file: results/step2_output.txt

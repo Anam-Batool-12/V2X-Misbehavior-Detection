@@ -1,0 +1,11 @@
+{'vehicle_id': 'V1', 'timestamp': 0, 'received_at': 0, 'position': 0, 'speed': 17.12, 'label': 'normal'}
+{'vehicle_id': 'V2', 'timestamp': 0, 'received_at': 0, 'position': 50, 'speed': 12.2, 'label': 'normal'}
+{'vehicle_id': 'V3', 'timestamp': 0, 'received_at': 0, 'position': 100, 'speed': 14.2, 'label': 'normal'}
+{'vehicle_id': 'V4', 'timestamp': 0, 'received_at': 0, 'position': 150, 'speed': 13.79, 'label': 'normal'}
+{'vehicle_id': 'V5', 'timestamp': 0, 'received_at': 0, 'position': 200, 'speed': 17.89, 'label': 'normal'}
+{'vehicle_id': 'V1', 'timestamp': 1, 'received_at': 1, 'position': 17.21, 'speed': 17.3, 'label': 'normal'}
+{'vehicle_id': 'V2', 'timestamp': 1, 'received_at': 1, 'position': 62.4, 'speed': 12.59, 'label': 'normal'}
+{'vehicle_id': 'V3', 'timestamp': 1, 'received_at': 1, 'position': 113.99, 'speed': 13.79, 'label': 'normal'}
+{'vehicle_id': 'V4', 'timestamp': 1, 'received_at': 1, 'position': 163.75, 'speed': 13.71, 'label': 'normal'}
+{'vehicle_id': 'V5', 'timestamp': 1, 'received_at': 1, 'position': 217.65, 'speed': 17.42, 'label': 'normal'}
+Total messages: 1000
