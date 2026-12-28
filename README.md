@@ -1,7 +1,7 @@
 # V2X Misbehavior Detection
 
 A learning project that compares rule-based and machine learning methods
-for detecting false vehicle messages. Built with AI assistance.
+for detecting false vehicle messages. 
 
 ## Research question
 Which method detects false V2X messages better on this dataset:
@@ -44,3 +44,10 @@ python3 src/evaluate.py
 python3 src/plot_results.py
 python3 src/visualize.py
 
+##  AI Assistance Disclosure
+I used AI tools specifically to assist with:
+Isolation Forest model implementation.
+Data visualization.
+Evaluation code and results analysis.
+
+I chose the research direction, conducted the experiments, and reviewed the implementation and experimental findings. I also examined and refined the AI-assisted contributions as part of my learning process.
