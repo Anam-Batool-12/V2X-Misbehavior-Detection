@@ -16,3 +16,7 @@ Work in progress.
 Green squares are accepted messages. A red X is a message flagged by the rule detector.
 
 ![Detection results](results/simulation.png)
+
+## Results
+
+![Rules vs ML](results/comparison.png)
