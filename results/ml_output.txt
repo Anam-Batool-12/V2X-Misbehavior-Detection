@@ -1,0 +1,11 @@
+Features built: 1020
+[0, 0.18, 0.0]
+[0, 0.39, 0.01]
+[0, 0.41, 0.01]
+[0, 12.63, 6.28]
+[0, 0.47, 0.0]
+Messages flagged by the model: 62
+normal: 20 flagged out of 960
+false_position: 10 flagged out of 20
+false_speed: 13 flagged out of 20
+replay: 19 flagged out of 20

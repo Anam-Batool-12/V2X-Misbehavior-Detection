@@ -70,3 +70,8 @@ It checks one message at a time.
 3. If the position is more than 5 m from the expected one, it is a false position.
 4. Otherwise it is normal, and it is saved as the last accepted message.
 A rejected message is never saved.
+
+## Isolation Forest
+A ready-made model from scikit-learn. It finds messages that are easy to
+separate from the rest. It does not use my rule limits or the labels.
+contamination=0.06 is my guess of how many messages are unusual.
