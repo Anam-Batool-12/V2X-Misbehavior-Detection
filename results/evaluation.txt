@@ -1,0 +1,4 @@
+Rules: TP=59 FP=1 FN=1
+  Precision=98% Recall=98% F1=98%
+ML: TP=42 FP=20 FN=18
+  Precision=68% Recall=70% F1=69%
