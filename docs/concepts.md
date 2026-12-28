@@ -54,3 +54,11 @@ everything gets about 94% accuracy but catches no attack.
 ## Last accepted message
 The detector does not remember a rejected message. Otherwise the next
 genuine message can raise a false alarm.
+
+## Rule-based detector
+Fixed limits written by me: message age, speed change and position error.
+
+## Where my rules failed
+After a rejected message, the time gap grows, so the allowed speed change
+also grows. One small false speed passed, and the next genuine message
+was wrongly flagged.
