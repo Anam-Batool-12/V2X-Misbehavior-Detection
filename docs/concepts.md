@@ -62,3 +62,11 @@ Fixed limits written by me: message age, speed change and position error.
 After a rejected message, the time gap grows, so the allowed speed change
 also grows. One small false speed passed, and the next genuine message
 was wrongly flagged.
+
+## How my rule detector works
+It checks one message at a time.
+1. If the message is more than 1 second old, it is a replay.
+2. If the speed changed by more than 2 m/s per second, it is a false speed.
+3. If the position is more than 5 m from the expected one, it is a false position.
+4. Otherwise it is normal, and it is saved as the last accepted message.
+A rejected message is never saved.
