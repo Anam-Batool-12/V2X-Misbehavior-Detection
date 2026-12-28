@@ -1,0 +1,5 @@
+Total messages: 1020
+{'normal': 960, 'false_speed': 20, 'false_position': 20, 'replay': 20}
+{'vehicle_id': 'V2', 'timestamp': 6, 'received_at': 6, 'position': 114.27, 'speed': 12.34, 'label': 'false_position'}
+{'vehicle_id': 'V4', 'timestamp': 1, 'received_at': 1, 'position': 163.75, 'speed': 1.16, 'label': 'false_speed'}
+{'vehicle_id': 'V2', 'timestamp': 35, 'received_at': 43, 'position': 463.34, 'speed': 10.5, 'label': 'replay'}

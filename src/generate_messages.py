@@ -38,10 +38,54 @@ for t in range(DURATION):
         }
         messages.append(message)
 
-for message in messages[:10]:
-    print(message)
+# Step 3: Add labelled attacks (false position, false speed, replay)
+ATTACKERS = ["V2", "V4"]
+
+# Messages the attackers can tamper with (not the first one at t = 0)
+targets = [m for m in messages if m["vehicle_id"] in ATTACKERS and m["timestamp"] > 0]
+chosen = random.sample(targets, 40)   # 40 different messages
+
+# False position: first 20 chosen messages
+for message in chosen[:20]:
+    offset = random.uniform(3, 100) * random.choice([-1, 1])
+    if message["position"] + offset < 0:
+        offset = -offset
+    message["position"] = round(message["position"] + offset, 2)
+    message["label"] = "false_position"
+
+# False speed: other 20 chosen messages
+for message in chosen[20:]:
+    offset = random.uniform(2, 15) * random.choice([-1, 1])
+    if message["speed"] + offset < 0:
+        offset = -offset
+    message["speed"] = round(message["speed"] + offset, 2)
+    message["label"] = "false_speed"
+
+# Replay: send 20 old genuine messages again, 3 to 30 seconds later
+old_messages = [m for m in targets if m["label"] == "normal" and m["timestamp"] < DURATION - 30]
+
+for original in random.sample(old_messages, 20):
+    replayed = original.copy()
+    replayed["received_at"] = original["timestamp"] + random.randint(3, 30)
+    replayed["label"] = "replay"
+    messages.append(replayed)
+
+# Put all messages in the order they are received
+messages.sort(key=lambda m: m["received_at"])
+
+# Count each label
+counts = {}
+for message in messages:
+    counts[message["label"]] = counts.get(message["label"], 0) + 1
 
 print("Total messages:", len(messages))
+print(counts)
 
-# Step 3: Add labelled attacks (false position, false speed, replay)
+# Show one example of each attack
+for label in ["false_position", "false_speed", "replay"]:
+    for message in messages:
+        if message["label"] == label:
+            print(message)
+            break
+
 # Step 4: Save all messages to data/messages.csv
