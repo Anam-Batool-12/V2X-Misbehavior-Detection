@@ -11,3 +11,8 @@ Synthetic data generated with Python.
 
 ## Status
 Work in progress.
+
+## Visualization
+Green squares are accepted messages. A red X is a message flagged by the rule detector.
+
+![Detection results](results/simulation.png)
