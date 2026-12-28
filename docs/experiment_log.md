@@ -19,3 +19,10 @@
 - Position uses the average of old and new speed.
 - Check: V1 at t=1 is 17.21 m, which matches (17.12 + 17.30) / 2.
 - Output file: results/step2_output.txt
+
+## Step 3 and 4: Attacks and dataset
+
+- Attackers: V2 and V4.
+- 20 false position, 20 false speed and 20 replay messages.
+- Total 1020 messages: 960 normal, 60 attack.
+- Dataset saved to data/messages.csv.

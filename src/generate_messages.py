@@ -89,3 +89,11 @@ for label in ["false_position", "false_speed", "replay"]:
             break
 
 # Step 4: Save all messages to data/messages.csv
+import csv
+
+with open("data/messages.csv", "w", newline="") as file:
+    writer = csv.DictWriter(file, fieldnames=messages[0].keys())
+    writer.writeheader()
+    writer.writerows(messages)
+
+print("Saved to data/messages.csv")
